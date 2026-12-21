@@ -2,7 +2,7 @@
 
 Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
 
-**[Unduh GreenFarm3-v1.0.6.apk](GreenFarm3-v1.0.6.apk)** · Android 5.0 ke atas
+**[Unduh GreenFarm3-v1.0.6.apk](../../releases)** · Android 5.0 ke atas
 
 Green Farm 3 (Gameloft) — game Java ME yang diport native ke Android. Bytecode asli game dijalankan di atas runtime J2ME kustom, bukan emulator dan bukan remake.
 
